@@ -1,4 +1,4 @@
 My first repository
 Git practice
 
-Практика Git: публикация правки.
+Practice: updated README.
